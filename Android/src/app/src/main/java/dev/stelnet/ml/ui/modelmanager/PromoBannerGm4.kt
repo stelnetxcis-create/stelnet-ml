@@ -111,7 +111,7 @@ fun PromoBannerGm4(onDismiss: () -> Unit, modifier: Modifier = Modifier) {
           Text(stringResource(R.string.dismiss))
         }
         Button(
-          onClick = { uriHandler.openUri("https://github.com/stelnetxcis-create/stelnet-ml") },
+          onClick = { uriHandler.openUri("https://github.com/stelnetxcs-create/stelnet-ml/blob/main/README.md") },
           modifier = Modifier.padding(start = 8.dp).height(32.dp),
           contentPadding = BUTTON_PADDING,
         ) {

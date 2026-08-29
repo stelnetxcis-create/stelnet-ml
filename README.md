@@ -31,8 +31,7 @@ The Mobile Lab designation marks the beta phase of our on-device migration. We s
 | Name | Parameters | Quant | Context | Snapdragon Ready |
 |------|-----------|-------|---------|-----------------|
 | Ciel 4B | 4B | 4-bit | 32K | Yes |
-| Ciel 2B | 2B | 4-bit | 32K | Yes |
-| Ciel 1.5B | 1.5B | 4-bit | 32K | Yes |
+| Stella Mobile | 270M | 8-bit | 8K | Yes |
 
 ## Build
 

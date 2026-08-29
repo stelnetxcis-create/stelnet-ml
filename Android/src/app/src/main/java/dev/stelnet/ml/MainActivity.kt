@@ -175,7 +175,7 @@ class MainActivity : ComponentActivity() {
     enableEdgeToEdge()
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
       // Fix for three-button nav not properly going edge-to-edge.
-      // See: https://github.com/stelnetxcis-create/stelnet-ml/issues
+      // See: https://github.com/stelnetxcs-create/stelnet-ml/issues
       window.isNavigationBarContrastEnforced = false
     }
     // Keep the screen on while the app is running for better demo experience.

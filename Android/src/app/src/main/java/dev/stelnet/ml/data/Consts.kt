@@ -85,6 +85,6 @@ val SOC =
 
 // URLs for Agent Skills.
 object AgentSkillsURLs {
-  const val REPOSITORY = "https://github.com/stelnetxcis-create/stelnet-ml"
-  const val DISCUSSIONS = "https://github.com/stelnetxcis-create/stelnet-ml/discussions"
+  const val REPOSITORY = "https://github.com/stelnetxcs-create/stelnet-ml/blob/main/README.md"
+  const val DISCUSSIONS = "https://github.com/stelnetxcs-create/stelnet-ml/discussions"
 }

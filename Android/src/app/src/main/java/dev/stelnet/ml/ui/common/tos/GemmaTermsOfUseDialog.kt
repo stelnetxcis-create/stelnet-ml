@@ -75,7 +75,7 @@ fun GemmaTermsOfUseDialog(
               append("Gemma models on the StelNet ML app are governed by the ")
               append(
                 buildTrackableUrlAnnotatedString(
-                  url = "https://github.com/stelnetxcis-create/stelnet-ml/terms",
+                  url = "https://github.com/stelnetxcs-create/stelnet-ml/blob/main/TERMS.md",
                   linkText = "Gemma Terms of Service",
                 )
               )

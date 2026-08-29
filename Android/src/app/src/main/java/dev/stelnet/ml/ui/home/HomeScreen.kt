@@ -672,7 +672,7 @@ private fun IntroText(enableAnimation: Boolean, gm4: Boolean) {
     }
 
   val introText = buildAnnotatedString {
-    val gemma4Url = "https://github.com/stelnetxcis-create/stelnet-ml"
+    val gemma4Url = "https://github.com/stelnetxcs-create/stelnet-ml/blob/main/README.md"
     if (gm4) {
       append("${stringResource(R.string.gemma4_intro_part_1)} ")
       append(

@@ -42,7 +42,7 @@
       "modelId": "Xenna/stella-mobile-litertlm",
       "modelFile": "stella-mobile.litertlm",
       "commitHash": "main",
-      "description": "StelNet Stella — lightweight function-tuned model for mobile control and Tiny Garden. Small, fast, and built specifically for tool use on device.",
+      "description": "StelNet Stella — lightweight function-tuned model for mobile control. Small, fast, and built specifically for tool use on device.",
       "sizeInBytes": 288964608,
       "defaultConfig": {
         "topK": 32,
@@ -50,7 +50,7 @@
         "temperature": 0.7,
         "accelerators": "cpu",
         "maxContextLength": 8192,
-        "maxTokens": 512
+        "maxTokens": 2000
       },
       "taskTypes": [
         "llm_tiny_garden",

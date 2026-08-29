@@ -352,12 +352,12 @@ fun SettingsDialog(
               Text(stringResource(R.string.settings_dialog_view_app_terms_of_service))
             }
             ClickableLink(
-              url = "https://github.com/stelnetxcis-create/stelnet-ml/blob/main/TERMS.md",
+              url = "https://github.com/stelnetxcs-create/stelnet-ml/blob/main/TERMS.md",
               linkText = stringResource(R.string.tos_dialog_title_gemma),
               modifier = Modifier.padding(top = 4.dp),
             )
             ClickableLink(
-              url = "https://github.com/stelnetxcis-create/stelnet-ml/blob/main/PROHIBITED_USE.md",
+              url = "https://github.com/stelnetxcs-create/stelnet-ml/blob/main/PROHIBITED_USE.md",
               linkText = stringResource(R.string.settings_dialog_gemma_prohibited_use_policy),
               modifier = Modifier.padding(top = 8.dp),
             )

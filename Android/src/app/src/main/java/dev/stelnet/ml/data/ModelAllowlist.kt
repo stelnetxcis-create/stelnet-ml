@@ -188,7 +188,7 @@ data class AllowedModel(
 
     if (runtimeType == RuntimeType.AICORE) {
       downloadUrl = ""
-      learnMoreUrl = "https://github.com/stelnetxcis-create/stelnet-ml/terms"
+      learnMoreUrl = "https://github.com/stelnetxcs-create/stelnet-ml/blob/main/TERMS.md"
     }
 
     // Misc.

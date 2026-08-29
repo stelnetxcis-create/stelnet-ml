@@ -64,7 +64,7 @@ fun AICoreAccessPanel() {
         val intent =
           Intent(
             Intent.ACTION_VIEW,
-            "https://github.com/stelnetxcis-create/stelnet-ml".toUri(),
+            "https://github.com/stelnetxcs-create/stelnet-ml/issues".toUri(),
           )
         context.startActivity(intent)
       },
