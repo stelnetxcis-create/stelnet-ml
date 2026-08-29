@@ -49,9 +49,9 @@ class LlmSingleTurnTask @Inject constructor(@ApplicationContext private val cont
       models = mutableListOf(),
       description = context.getString(R.string.task_desc_prompt_lab),
       shortDescription = context.getString(R.string.task_short_desc_prompt_lab),
-      docUrl = "https://github.com/stelnet-ml/Inference-Engine/blob/main/kotlin/README.md",
+      docUrl = "https://github.com/stelnetxcis-create/stelnet-ml/blob/main/docs/api-reference.md",
       sourceCodeUrl =
-        "https://github.dev.stelnet.ml/blob/main/Android/src/app/src/main/java/dev.stelnet.ml/ui/llmchat/LlmChatModelHelper.kt",
+        "https://github.com/stelnetxcis-create/stelnet-ml/blob/main/Android/src/app/src/main/java/dev/stelnet/ml/ui/llmchat/LlmChatModelHelper.kt",
       textInputPlaceHolderRes = R.string.text_input_placeholder_llm_chat,
     )
   }

@@ -54,9 +54,9 @@ class MobileActionsTask @Inject constructor(@ApplicationContext private val cont
       label = context.getString(R.string.mobile_actions_title),
       description = context.getString(R.string.task_desc_mobile_actions),
       shortDescription = context.getString(R.string.mobile_actions_description),
-      docUrl = "https://github.com/stelnet-ml/Inference-Engine/blob/main/kotlin/README.md",
+      docUrl = "https://github.com/stelnetxcis-create/stelnet-ml/blob/main/docs/api-reference.md",
       sourceCodeUrl =
-        "https://github.dev.stelnet.ml/blob/main/Android/src/app/src/main/java/dev.stelnet.ml/customtasks/mobileactions",
+        "https://github.com/stelnetxcis-create/stelnet-ml/blob/main/Android/src/app/src/main/java/dev.stelnet.ml/customtasks/mobileactions",
       category = Category.LLM,
       icon = Icons.Outlined.Functions,
       agentNameRes = R.string.chat_agent_agent_name,

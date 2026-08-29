@@ -210,7 +210,7 @@ fun McpManagerBottomSheet(
                 style = MaterialTheme.typography.titleLarge,
               )
               ClickableLink(
-                url = "https://github.dev.stelnet.ml/tree/main/mcp",
+                url = "https://github.com/stelnetxcis-create/stelnet-ml/tree/main/mcp",
                 linkText = stringResource(R.string.learn_more_about_mcp_short),
                 modifier = Modifier.padding(top = 4.dp),
                 textAlign = TextAlign.Start,
@@ -430,7 +430,7 @@ private fun EmptyMcpServerView(onAddClick: () -> Unit, onDismiss: () -> Unit) {
           Text(stringResource(R.string.add_mcp_server))
         }
         ClickableLink(
-          url = "https://github.dev.stelnet.ml/tree/main/mcp",
+          url = "https://github.com/stelnetxcis-create/stelnet-ml/tree/main/mcp",
           linkText = stringResource(R.string.learn_more_about_mcp),
           modifier = Modifier.padding(top = 16.dp),
         )

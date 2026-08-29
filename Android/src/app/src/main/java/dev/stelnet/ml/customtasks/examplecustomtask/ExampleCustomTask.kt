@@ -71,9 +71,9 @@ class ExampleCustomTask @Inject constructor() : CustomTask {
           "below are configured in different ways in terms of how the model file is provided " +
           "(pushed to device manually, vs downloaded from internet).",
       docUrl =
-        "https://github.dev.stelnet.ml/Android/src/app/src/main/java/dev.stelnet.ml/customtasks/common/CustomTask.kt",
+        "https://github.com/stelnetxcis-create/stelnet-ml/Android/src/app/src/main/java/dev.stelnet.ml/customtasks/common/CustomTask.kt",
       sourceCodeUrl =
-        "https://github.dev.stelnet.ml/Android/src/app/src/main/java/dev.stelnet.ml/customtasks/examplecustomtask/ExampleCustomTask.kt",
+        "https://github.com/stelnetxcis-create/stelnet-ml/Android/src/app/src/main/java/dev.stelnet.ml/customtasks/examplecustomtask/ExampleCustomTask.kt",
       models =
         mutableListOf(
           Model(

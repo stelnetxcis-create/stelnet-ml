@@ -89,9 +89,9 @@ class TinyGardenTask @Inject constructor(@ApplicationContext private val context
       label = context.getString(R.string.task_label_tiny_garden),
       description = context.getString(R.string.task_desc_tiny_garden),
       shortDescription = context.getString(R.string.task_short_desc_tiny_garden),
-      docUrl = "https://github.com/stelnet-ml/Inference-Engine/blob/main/kotlin/README.md",
+      docUrl = "https://github.com/stelnetxcis-create/stelnet-ml/blob/main/docs/api-reference.md",
       sourceCodeUrl =
-        "https://github.dev.stelnet.ml/blob/main/Android/src/app/src/main/java/dev.stelnet.ml/customtasks/tinygarden",
+        "https://github.com/stelnetxcis-create/stelnet-ml/blob/main/Android/src/app/src/main/java/dev.stelnet.ml/customtasks/tinygarden",
       category = Category.LLM,
       icon = Icons.Outlined.LocalFlorist,
       agentNameRes = R.string.chat_agent_agent_name,

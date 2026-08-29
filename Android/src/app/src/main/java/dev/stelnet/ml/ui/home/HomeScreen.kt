@@ -671,7 +671,7 @@ private fun IntroText(enableAnimation: Boolean, gm4: Boolean) {
     }
 
   val introText = buildAnnotatedString {
-    val gemma4Url = "https://github.com/stelnetxcis-create/stelnet-ml/gemma"
+    val gemma4Url = "https://github.com/stelnetxcis-create/stelnet-ml"
     if (gm4) {
       append("${stringResource(R.string.gemma4_intro_part_1)} ")
       append(
@@ -889,10 +889,6 @@ private fun TaskList(
         listOf(
           modelManagerViewModel.getTaskById(BuiltInTaskId.LLM_CHAT),
           modelManagerViewModel.getTaskById(BuiltInTaskId.LLM_AGENT_CHAT),
-          modelManagerViewModel.getTaskById(BuiltInTaskId.LLM_PROMPT_LAB),
-          modelManagerViewModel.getTaskById(BuiltInTaskId.LLM_ASK_IMAGE),
-          modelManagerViewModel.getTaskById(BuiltInTaskId.LLM_ASK_AUDIO),
-          modelManagerViewModel.getTaskById(BuiltInTaskId.LLM_TINY_GARDEN),
         ).filterNotNull()) {
         TaskCard(
           task = task,

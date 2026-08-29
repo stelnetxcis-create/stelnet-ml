@@ -44,7 +44,7 @@ data class TinyGardenCommand(
  * A class that defines the tools available to the Tiny Garden game.
  *
  * Instructions:
- * https://github.com/stelnet-ml/Inference-Engine/blob/main/kotlin/README.md#6-defining-and-using-tools
+ * https://github.com/stelnetxcis-create/stelnet-ml/blob/main/docs/api-reference.md#6-defining-and-using-tools
  */
 class TinyGardenTools(val onFunctionCalled: (command: TinyGardenCommand) -> Unit) : ToolSet {
 

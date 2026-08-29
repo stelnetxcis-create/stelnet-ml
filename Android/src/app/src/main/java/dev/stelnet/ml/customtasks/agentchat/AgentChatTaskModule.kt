@@ -141,7 +141,7 @@ constructor(
       shortDescription = context.getString(R.string.task_short_desc_agent_skills),
       docUrl = "https://github.com/stelnet-ml/Inference-Engine/blob/main/kotlin/README.md",
       sourceCodeUrl =
-        "https://github.dev.stelnet.ml/blob/main/Android/src/app/src/main/java/dev.stelnet.ml/customtasks/agentchat/",
+        "https://github.com/stelnetxcis-create/stelnet-ml/blob/main/Android/src/app/src/main/java/dev.stelnet.ml/customtasks/agentchat/",
       textInputPlaceHolderRes = R.string.text_input_placeholder_llm_chat,
       defaultSystemPrompt = DEFAULT_SYSTEM_PROMPT_TRIMMED,
     )
