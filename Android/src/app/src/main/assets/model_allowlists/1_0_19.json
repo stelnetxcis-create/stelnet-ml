@@ -19,7 +19,9 @@
       "taskTypes": [
         "llm_chat",
         "llm_agent_chat",
-        "llm_prompt_lab"
+        "llm_prompt_lab",
+        "llm_tiny_garden",
+        "llm_mobile_actions"
       ],
       "disabled": false,
       "llmSupportImage": true,
