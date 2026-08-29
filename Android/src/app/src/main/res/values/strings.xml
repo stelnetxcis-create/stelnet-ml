@@ -28,7 +28,7 @@
   <string name="image_limit_ignored_message" translatable="true" description="Toast message indicating some images were ignored due to limit. [CHAR_LIMIT=110]">Some images have been ignored due to limit.</string>
   <string name="aichat_initializing_title" translatable="true" description="Status indicator when initializing model. [CHAR_LIMIT=31]">Initializing model</string>
   <string name="aichat_initializing_content" translatable="true" description="Loading message shown while a chat or translator session is initializing. [CHAR_LIMIT=110]">Sit tight, this can take up to 1 minute</string>
-  <string name="app_intro" translatable="true" description="Introduction text shown on the home screen. [CHAR_LIMIT=90]">Explore a world of amazing on-device models from</string>
+  <string name="app_intro" translatable="true" description="Introduction text shown on the home screen. [CHAR_LIMIT=90]">StelNet runs real AI on your device. No cloud, no accounts, no waiting. Built for speed, privacy, and actual daily use.</string>
   <string name="app_name" translatable="false">StelNet ML</string>
   <string name="app_name_first_part" translatable="false">StelNet</string>
   <string name="app_name_second_part" translatable="false">ML</string>
@@ -721,22 +721,22 @@
   <string name="task_label_tiny_garden" translatable="false">Tiny Garden</string>
   <string name="task_label_agent_skills" translatable="false">Agent Skills</string>
   <!-- Description for the AI Chat task. [CHAR_LIMIT=100] -->
-  <string name="task_desc_ai_chat" translatable="true" description="Description for the AI Chat task. [CHAR_LIMIT=90]">Chat with on-device large language models</string>
+  <string name="task_desc_ai_chat" translatable="true" description="Description for the AI Chat task. [CHAR_LIMIT=90]">Talk directly to a local model. No internet, no uploads, just a private on-device chat that runs quietly in the background.</string>
   <!-- Short description for the AI Chat task. [CHAR_LIMIT=35] -->
-  <string name="task_short_desc_ai_chat" translatable="true" description="Short description for the AI Chat task. [CHAR_LIMIT=45]">Chat with an on-device LLM</string><!-- Description for the Ask Image task. [CHAR_LIMIT=100] -->
-  <string name="task_desc_ask_image" translatable="true" description="Description for the Ask Image task. [CHAR_LIMIT=106]">Ask questions about images with on-device large language models</string>
+  <string name="task_short_desc_ai_chat" translatable="true" description="Short description for the AI Chat task. [CHAR_LIMIT=45]">Private on-device chat</string><!-- Description for the Ask Image task. [CHAR_LIMIT=100] -->
+  <string name="task_desc_ask_image" translatable="true" description="Description for the Ask Image task. [CHAR_LIMIT=106]">Show the model a photo and ask anything about it — scene details, objects, handwriting, UI text, whatever you need.</string>
   <!-- Short description for the Ask Image task. [CHAR_LIMIT=35] -->
-  <string name="task_short_desc_ask_image" translatable="true" description="Short description for the Ask Image task. [CHAR_LIMIT=45]">Ask questions about images</string><!-- Description for the Audio Scribe task. [CHAR_LIMIT=100] -->
-  <string name="task_desc_audio_scribe" translatable="true" description="Description for the Audio Scribe task. [CHAR_LIMIT=142]">Instantly transcribe and/or translate audio clips using on-device large language models</string>
+  <string name="task_short_desc_ask_image" translatable="true" description="Short description for the Ask Image task. [CHAR_LIMIT=45]">Understand images locally</string><!-- Description for the Audio Scribe task. [CHAR_LIMIT=100] -->
+  <string name="task_desc_audio_scribe" translatable="true" description="Description for the Audio Scribe task. [CHAR_LIMIT=142]">Record or pick an audio clip and get a transcription or rough translation straight on the device.</string>
   <!-- Short description for the Audio Scribe task. [CHAR_LIMIT=35] -->
   <string name="task_short_desc_audio_scribe" translatable="true" description="Short description for the Audio Scribe task. [CHAR_LIMIT=45]">Transcribe and translate audio</string><!-- Description for the Prompt Lab task. [CHAR_LIMIT=100] -->
-  <string name="task_desc_prompt_lab" translatable="true" description="Description for the Prompt Lab task. [CHAR_LIMIT=99]">Single turn use cases with on-device large language models</string>
+  <string name="task_desc_prompt_lab" translatable="true" description="Description for the Prompt Lab task. [CHAR_LIMIT=99]">One prompt, one answer. Fast local single-turn workflows for summaries, rewrites, notes, and quick answers.</string>
   <!-- Short description for the Prompt Lab task. [CHAR_LIMIT=35] -->
-  <string name="task_short_desc_prompt_lab" translatable="true" description="Short description for the Prompt Lab task. [CHAR_LIMIT=45]">Single turn use cases</string>
+  <string name="task_short_desc_prompt_lab" translatable="true" description="Short description for the Prompt Lab task. [CHAR_LIMIT=45]">Fast single-turn answers</string>
   <!-- Description for the Agent Skills task. [CHAR_LIMIT=100] -->
-  <string name="task_desc_agent_skills" translatable="true" description="Description for the Agent Skills task. [CHAR_LIMIT=106]">Chat with on-device large language models with skills and tools</string>
+  <string name="task_desc_agent_skills" translatable="true" description="Description for the Agent Skills task. [CHAR_LIMIT=106]">Give the model small tools and let it finish multi-step tasks for you — lists, reminders, lookups, routing, chains.</string>
   <!-- Short description for the Agent Skills task. [CHAR_LIMIT=35] -->
-  <string name="task_short_desc_agent_skills" translatable="true" description="Short description for the Agent Skills task. [CHAR_LIMIT=45]">Complete agentic tasks with chat</string>
+  <string name="task_short_desc_agent_skills" translatable="true" description="Short description for the Agent Skills task. [CHAR_LIMIT=45]">Real agentic task execution</string>
 
   <!-- Label for the link to example code. [CHAR_LIMIT=20] -->
   <string name="example_code" translatable="true" description="Label for the link to example code. [CHAR_LIMIT=21]">Example code</string>

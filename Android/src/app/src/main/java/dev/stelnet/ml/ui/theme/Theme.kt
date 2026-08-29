@@ -151,17 +151,17 @@ val lightCustomColors =
   CustomColors(
     appTitleGradientColors = listOf(Color(0xFFB056FF), Color(0xFF7C4DFF)),
     tabHeaderBgColor = Color(0xFFB056FF),
-    taskCardBgColor = surfaceContainerLowestLight,
+    taskCardBgColor = Color(0xFFEFEFEF),
     taskBgColors =
       listOf(
-        // red
-        Color(0xFFFFF5F5),
-        // green
-        Color(0xFFF4FBF6),
-        // blue
-        Color(0xFFF1F6FE),
-        // yellow
-        Color(0xFFFFFBF0),
+        // inverted red
+        Color(0xFFB2D2D3),
+        // inverted green
+        Color(0xFFEBC3DF),
+        // inverted blue
+        Color(0xFFDCCFB1),
+        // inverted yellow
+        Color(0xFFB3C4F0),
       ),
     taskBgGradientColors =
       listOf(
@@ -246,25 +246,25 @@ val darkCustomColors =
       ),
     taskBgGradientColors =
       listOf(
-        // red
-        listOf(Color(0xFFE25F57), Color(0xFFDB372D)),
-        // green
-        listOf(Color(0xFF41A15F), Color(0xFF128937)),
-        // blue
-        listOf(Color(0xFF669DF6), Color(0xFF3174F1)),
-        // yellow
-        listOf(Color(0xFFFDD45D), Color(0xFFCAA12A)),
+        // inverted red
+        listOf(Color(0xFF1DA0A8), Color(0xFF24C8D2)),
+        // inverted green
+        listOf(Color(0xFFBE5EA0), Color(0xFFED76C8)),
+        // inverted blue
+        listOf(Color(0xFF996209), Color(0xFFCE8B0E)),
+        // inverted yellow
+        listOf(Color(0xFF022BA2), Color(0xFF355ED5)),
       ),
     taskIconColors =
       listOf(
-        // red.
-        Color(0xFFE25F57),
-        // green
-        Color(0xFF41A15F),
-        // blue
-        Color(0xFF669DF6),
-        // yellow
-        Color(0xFFCAA12A),
+        // inverted red
+        Color(0xFF1DA0A8),
+        // inverted green
+        Color(0xFFBE5EA0),
+        // inverted blue
+        Color(0xFF996209),
+        // inverted yellow
+        Color(0xFF022BA2),
       ),
     taskIconShapeBgColor = Color(0xFF202124),
     homeBottomGradient = listOf(Color(0x00F8F9FF), Color(0x1AF6AD01)),

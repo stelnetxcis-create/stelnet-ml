@@ -112,14 +112,9 @@ class MobileActionsTask @Inject constructor(@ApplicationContext private val cont
 }
 
 fun getSystemPrompt(): Contents {
-  @SuppressWarnings("JavaTimeDefaultTimeZone") val now = LocalDateTime.now()
-  val curDateTimeString = now.format(DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ss"))
-  val dayOfWeekString = now.format(DateTimeFormatter.ofPattern("EEEE"))
   return Contents.of(
     listOf(
-        "You are a model that can do function calling with the following functions",
-        "Current date and time given in YYYY-MM-DDTHH:MM:SS format: ${curDateTimeString}\nDay of week is $dayOfWeekString",
-      )
-      .map { Content.Text(it) }
+      "You control this device via functions. Use the shortest valid call.",
+    ).map { Content.Text(it) }
   )
 }

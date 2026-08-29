@@ -244,7 +244,8 @@ fun HomeScreen(
         horizontalArrangement = Arrangement.Center,
       ) {
         CircularProgressIndicator(
-          trackColor = MaterialTheme.colorScheme.surfaceVariant,
+          trackColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.25f),
+          color = MaterialTheme.colorScheme.onSurface,
           strokeWidth = 3.dp,
           modifier = Modifier.padding(end = 8.dp).size(20.dp),
         )

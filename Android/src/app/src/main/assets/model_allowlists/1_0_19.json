@@ -5,7 +5,7 @@
       "modelId": "Xenna/ciel-4b-litertlm",
       "modelFile": "ciel-4b.litertlm",
       "commitHash": "main",
-      "description": "StelNet Ciel 4B on-device model",
+      "description": "StelNet Ciel 4B on-device model. Ciel handles chat, agent, prompt, image, and audio tasks. This is the workhorse model — 4B, local, and fast enough to actually use.",
       "sizeInBytes": 3584162816,
       "defaultConfig": {
         "topK": 64,
@@ -42,7 +42,7 @@
       "modelId": "Xenna/stella-mobile-litertlm",
       "modelFile": "stella-mobile.litertlm",
       "commitHash": "main",
-      "description": "StelNet Stella — lightweight function-tuned model for mobile control and Tiny Garden.",
+      "description": "StelNet Stella — lightweight function-tuned model for mobile control and Tiny Garden. Small, fast, and built specifically for tool use on device.",
       "sizeInBytes": 288964608,
       "defaultConfig": {
         "topK": 32,

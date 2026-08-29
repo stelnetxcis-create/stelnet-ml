@@ -1382,6 +1382,7 @@ constructor(
         // We assume all imported models are LLM for now.
         isLlm = true,
         runtimeType = RuntimeType.LITERT_LM,
+        info = "Imported model: ${info.fileName}",
       )
     model.preProcess()
 

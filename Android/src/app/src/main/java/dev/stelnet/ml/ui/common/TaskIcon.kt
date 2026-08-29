@@ -23,6 +23,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -101,7 +102,7 @@ fun TaskIcon(
     }
     Icon(
       task.icon ?: ImageVector.vectorResource(task.iconVectorResourceId!!),
-      tint = Color.White,
+      tint = MaterialTheme.colorScheme.onSurface,
       modifier =
         Modifier.size(width * 0.55f)
           .graphicsLayer { alpha = iconAnimationProgress }
