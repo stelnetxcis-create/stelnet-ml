@@ -1,0 +1,13 @@
+{
+  "models": [
+    {
+      "name": "Ciel 4B",
+      "description": "StelNet Ciel 4B on-device model",
+      "size": "3.5B",
+      "format": "litertlm",
+      "url": "https://huggingface.co/Xenna/ciel-4b-litertlm/resolve/main/ciel-4b.litertlm",
+      "license": "custom",
+      "tags": ["chat", "agent"]
+    }
+  ]
+}

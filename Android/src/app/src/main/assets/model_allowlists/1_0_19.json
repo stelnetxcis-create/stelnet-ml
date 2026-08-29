@@ -1,0 +1,40 @@
+{
+  "models": [
+    {
+      "name": "Ciel 4B",
+      "modelId": "Xenna/ciel-4b-litertlm",
+      "modelFile": "ciel-4b.litertlm",
+      "commitHash": "main",
+      "description": "StelNet Ciel 4B on-device model",
+      "sizeInBytes": 3584162816,
+      "defaultConfig": {
+        "topK": 64,
+        "topP": 0.95,
+        "temperature": 1.0,
+        "accelerators": "gpu,cpu",
+        "visionAccelerator": "gpu",
+        "maxContextLength": 32000,
+        "maxTokens": 4000
+      },
+      "taskTypes": [
+        "llm_chat",
+        "llm_agent_chat",
+        "llm_prompt_lab"
+      ],
+      "disabled": false,
+      "llmSupportImage": true,
+      "llmSupportAudio": true,
+      "llmSupportTinyGarden": true,
+      "llmSupportMobileActions": false,
+      "capabilities": ["LLM_THINKING"],
+      "bestForTaskTypes": [],
+      "localModelFilePathOverride": "",
+      "url": "https://huggingface.co/Xenna/ciel-4b-litertlm/resolve/main/ciel-4b.litertlm?download=true",
+      "socToModelFiles": null,
+      "runtimeType": "LITERT_LM",
+      "updatableModelFiles": [],
+      "capabilityToTaskTypes": {}
+    }
+  ],
+  "aicoreRequirements": null
+}
